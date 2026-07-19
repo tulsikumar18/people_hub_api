@@ -294,34 +294,6 @@ http://localhost:3000
 
 ---
 
-# 📷 Screenshots
-
-You can add screenshots here after running the project.
-
-### Database Schema
-
-_Add Screenshot_
-
----
-
-### API Testing (Postman)
-
-_Add Screenshot_
-
----
-
-### Dashboard Response
-
-_Add Screenshot_
-
----
-
-### CSV Export
-
-_Add Screenshot_
-
----
-
 # 🔐 Validation
 
 The application validates incoming requests using **Express Validator**.
